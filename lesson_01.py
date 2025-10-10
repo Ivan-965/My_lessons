@@ -1,3 +1,3 @@
-name = "Аня"
-age = 22
-print(f"Привет, {name}! Тебе {age} года.")
+numbers = [1, 2, 3, 4]
+numbers.append(5) # добавление
+print(numbers[0]) # доступ по индексу
